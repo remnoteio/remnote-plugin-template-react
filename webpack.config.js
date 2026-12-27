@@ -9,6 +9,7 @@ const MiniCssExtractPlugin = require('mini-css-extract-plugin');
 const ReactRefreshWebpackPlugin = require('@pmmmwh/react-refresh-webpack-plugin');
 
 const CopyPlugin = require('copy-webpack-plugin');
+const readmeImages = require('./readme-images');
 
 const isProd = process.env.NODE_ENV === 'production';
 const isDevelopment = !isProd;
@@ -99,6 +100,7 @@ const config = {
         { from: 'README.md', to: '' },
       ],
     }),
+    readmeImages,
     fastRefresh,
   ].filter(Boolean),
 };
